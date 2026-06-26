@@ -1,6 +1,4 @@
-# timd Homebrew Tap
-
-Homebrew formulae for Steckling
+# Homebrew formulae for Steckling
 
 ```sh
 brew install timd/steckling/steckling
